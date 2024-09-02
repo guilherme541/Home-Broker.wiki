@@ -763,7 +763,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-02: Cadastrar no sistema</h3><a id="user-content-uc-02-cadastrar-no-sistema" class="anchor" aria-label="Permalink: UC-02: Cadastrar no sistema" href="[#uc-02-cadastrar-no-sistema](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-02-cadastrar-no-sistema)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -803,7 +802,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-03: Consultar OC</h3><a id="user-content-uc-03-consultar-oc" class="anchor" aria-label="Permalink: UC-03: Consultar OC" href="[#uc-03-consultar-oc](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-03-consultar-oc)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -843,7 +841,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-04: Permitir o envio de OC</h3><a id="user-content-uc-04-permitir-o-envio-de-oc" class="anchor" aria-label="Permalink: UC-04: Permitir o envio de OC" href="[#uc-04-permitir-o-envio-de-oc](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-04-permitir-o-envio-de-oc)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -883,7 +880,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-05: Modificar OC</h3><a id="user-content-uc-05-modificar-oc" class="anchor" aria-label="Permalink: UC-05: Modificar OC" href="[#uc-05-modificar-oc](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-05-modificar-oc)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -923,7 +919,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-06: Permitir o envio de OC por gatilho</h3><a id="user-content-uc-06-permitir-o-envio-de-oc-por-gatilho" class="anchor" aria-label="Permalink: UC-06: Permitir o envio de OC por gatilho" href="[#uc-06-permitir-o-envio-de-oc-por-gatilho](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-06-permitir-o-envio-de-oc-por-gatilho)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -963,7 +958,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-07: Cancelar a OC</h3><a id="user-content-uc-07-cancelar-a-oc" class="anchor" aria-label="Permalink: UC-07: Cancelar a OC" href="[#uc-07-cancelar-a-oc](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-07-cancelar-a-oc)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -1003,7 +997,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-08: Permitir consulta de status da OC</h3><a id="user-content-uc-08-permitir-consulta-de-status-da-oc" class="anchor" aria-label="Permalink: UC-08: Permitir consulta de status da OC" href="[#uc-08-permitir-consulta-de-status-da-oc](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-08-permitir-consulta-de-status-da-oc)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -1043,7 +1036,7 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-09: Consultar histórico de OC</h3><a id="user-content-uc-09-consultar-histórico-de-oc" class="anchor" aria-label="Permalink: UC-09: Consultar histórico de OC" href="[#uc-09-consultar-histórico-de-oc](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-09-consultar-hist%C3%B3rico-de-oc)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
 <table role="table">
 <thead>
 <tr>
@@ -1083,7 +1076,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-10: Gerenciar acessos e usuários da plataforma</h3><a id="user-content-uc-10-gerenciar-acessos-e-usuários-da-plataforma" class="anchor" aria-label="Permalink: UC-10: Gerenciar acessos e usuários da plataforma" href="[#uc-10-gerenciar-acessos-e-usuários-da-plataforma](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-10-gerenciar-acessos-e-usu%C3%A1rios-da-plataforma)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -1123,7 +1115,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-11: Consultar métricas de abertura, fechamento, máxima e mínima diária</h3><a id="user-content-uc-11-consultar-métricas-de-abertura-fechamento-máxima-e-mínima-diária" class="anchor" aria-label="Permalink: UC-11: Consultar métricas de abertura, fechamento, máxima e mínima diária" href="[#uc-11-consultar-métricas-de-abertura-fechamento-máxima-e-mínima-diária](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-11-consultar-m%C3%A9tricas-de-abertura-fechamento-m%C3%A1xima-e-m%C3%ADnima-di%C3%A1ria)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -1163,7 +1154,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-12: Cotar ações em carteira</h3><a id="user-content-uc-12-cotar-ações-em-carteira" class="anchor" aria-label="Permalink: UC-12: Cotar ações em carteira" href="[#uc-12-cotar-ações-em-carteira](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-12-cotar-a%C3%A7%C3%B5es-em-carteira)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -1203,7 +1193,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-13: Efetuar OV</h3><a id="user-content-uc-13-efetuar-ov" class="anchor" aria-label="Permalink: UC-13: Efetuar OV" href="[#uc-13-efetuar-ov](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-13-efetuar-ov)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -1243,7 +1232,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-14: Permitir o envio de OV por gatilho</h3><a id="user-content-uc-14-permitir-o-envio-de-ov-por-gatilho" class="anchor" aria-label="Permalink: UC-14: Permitir o envio de OV por gatilho" href="[#uc-14-permitir-o-envio-de-ov-por-gatilho](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-14-permitir-o-envio-de-ov-por-gatilho)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -1283,7 +1271,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-15: Modificar OV</h3><a id="user-content-uc-15-modificar-ov" class="anchor" aria-label="Permalink: UC-15: Modificar OV" href="[#uc-15-modificar-ov](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-15-modificar-ov)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -1324,7 +1311,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-16: Cancelar OV</h3><a id="user-content-uc-16-cancelar-ov" class="anchor" aria-label="Permalink: UC-16: Cancelar OV" href="[#uc-16-cancelar-ov](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-16-cancelar-ov)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -1364,7 +1350,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-17: Permitir consulta de status de OV</h3><a id="user-content-uc-17-permitir-consulta-de-status-de-ov" class="anchor" aria-label="Permalink: UC-17: Permitir consulta de status de OV" href="[#uc-17-permitir-consulta-de-status-de-ov](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-17-permitir-consulta-de-status-de-ov)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
@@ -1400,7 +1385,6 @@
 </tbody>
 </table>
 <hr>
-<div class="markdown-heading"><h3 class="heading-element">UC-18: Consultar histórico de OV</h3><a id="user-content-uc-18-consultar-histórico-de-ov" class="anchor" aria-label="Permalink: UC-18: Consultar histórico de OV" href="[#uc-18-consultar-histórico-de-ov](https://github.com/CaioAzs/HomeBroker-Modelagem/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso#uc-18-consultar-hist%C3%B3rico-de-ov)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <table role="table">
 <thead>
 <tr>
