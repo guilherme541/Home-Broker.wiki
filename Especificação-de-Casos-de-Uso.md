@@ -67,7 +67,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-02: Cadastrar no sistema</h3>
+            <h3 class="heading-element">UC-02: Cadastrar Cliente</h3>
             <a id="user-content-uc-02-cadastrar-no-sistema" class="anchor" aria-label="Permalink: UC-02: Cadastrar no sistema" href="#uc-02-cadastrar-no-sistema">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -181,7 +181,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-04: Permitir o envio de OC</h3>
+            <h3 class="heading-element">UC-03: Permitir o envio de ordem de compra (OC)</h3>
             <a id="user-content-uc-04-permitir-o-envio-de-oc" class="anchor" aria-label="Permalink: UC-04: Permitir o envio de OC" href="#uc-04-permitir-o-envio-de-oc">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -235,7 +235,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-05: Modificar OC</h3>
+            <h3 class="heading-element">UC-05: Modificação da ordem de compra</h3>
             <a id="user-content-uc-05-modificar-oc" class="anchor" aria-label="Permalink: UC-05: Modificar OC" href="#uc-05-modificar-oc">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -291,7 +291,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-06: Permitir o envio de OC por gatilho</h3>
+            <h3 class="heading-element">UC-08: Permitir o envio de OC por gatilho</h3>
             <a id="user-content-uc-06-permitir-o-envio-de-oc-por-gatilho" class="anchor" aria-label="Permalink: UC-06: Permitir o envio de OC por gatilho" href="#uc-06-permitir-o-envio-de-oc-por-gatilho">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -346,7 +346,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-07: Cancelar a OC</h3>
+            <h3 class="heading-element">UC-04: Cancelamento da ordem de compra</h3>
             <a id="user-content-uc-07-cancelar-a-oc" class="anchor" aria-label="Permalink: UC-07: Cancelar a OC" href="#uc-07-cancelar-a-oc">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -403,7 +403,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-08: Permitir consulta de status da OC</h3>
+            <h3 class="heading-element">UC-06: Permitir consulta de status da OC</h3>
             <a id="user-content-uc-08-permitir-consulta-de-status-da-oc" class="anchor" aria-label="Permalink: UC-08: Permitir consulta de status da OC" href="#uc-08-permitir-consulta-de-status-da-oc">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -456,7 +456,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-09: Consultar histórico de OC</h3>
+            <h3 class="heading-element">UC-07: Consultar histórico de OC</h3>
             <a id="user-content-uc-09-consultar-histórico-de-oc" class="anchor" aria-label="Permalink: UC-09: Consultar histórico de OC" href="#uc-09-consultar-histórico-de-oc">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -568,7 +568,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-11: Consultar métricas de abertura, fechamento, máxima e mínima diária</h3>
+            <h3 class="heading-element">UC-11: Consultar valores de abertura, fechamento, máxima e mínima diária</h3>
             <a
                 id="user-content-uc-11-consultar-métricas-de-abertura-fechamento-máxima-e-mínima-diária"
                 class="anchor"
@@ -625,7 +625,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-12: Cotar ações em carteira</h3>
+            <h3 class="heading-element">UC-15: Cotação das ações em carteira</h3>
             <a id="user-content-uc-12-cotar-ações-em-carteira" class="anchor" aria-label="Permalink: UC-12: Cotar ações em carteira" href="#uc-12-cotar-ações-em-carteira">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -678,7 +678,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-13: Efetuar OV</h3>
+            <h3 class="heading-element">UC-18: Permitir o envio de ordem de vendas (OV)</h3>
             <a id="user-content-uc-13-efetuar-ov" class="anchor" aria-label="Permalink: UC-13: Efetuar OV" href="#uc-13-efetuar-ov">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -732,7 +732,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-14: Permitir o envio de OV por gatilho</h3>
+            <h3 class="heading-element">UC-11: Permitir o envio de OV por gatilho</h3>
             <a id="user-content-uc-14-permitir-o-envio-de-ov-por-gatilho" class="anchor" aria-label="Permalink: UC-14: Permitir o envio de OV por gatilho" href="#uc-14-permitir-o-envio-de-ov-por-gatilho">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -788,7 +788,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-15: Modificar OV</h3>
+            <h3 class="heading-element">UC-09: Permitir modificação de ordem de vendas (OV)</h3>
             <a id="user-content-uc-15-modificar-ov" class="anchor" aria-label="Permalink: UC-15: Modificar OV" href="#uc-15-modificar-ov">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -841,7 +841,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-16: Cancelar OV</h3>
+            <h3 class="heading-element">UC-16: Cancelamento da OV</h3>
             <a id="user-content-uc-16-cancelar-ov" class="anchor" aria-label="Permalink: UC-16: Cancelar OV" href="#uc-16-cancelar-ov">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -900,7 +900,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-17: Permitir consulta de status de OV</h3>
+            <h3 class="heading-element">UC-12: Permitir consulta de status de OV</h3>
             <a id="user-content-uc-17-permitir-consulta-de-status-de-ov" class="anchor" aria-label="Permalink: UC-17: Permitir consulta de status de OV" href="#uc-17-permitir-consulta-de-status-de-ov">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -948,7 +948,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-18: Consultar histórico de OV</h3>
+            <h3 class="heading-element">UC-13: Consultar histórico de OV</h3>
             <a id="user-content-uc-18-consultar-histórico-de-ov" class="anchor" aria-label="Permalink: UC-18: Consultar histórico de OV" href="#uc-18-consultar-histórico-de-ov">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
