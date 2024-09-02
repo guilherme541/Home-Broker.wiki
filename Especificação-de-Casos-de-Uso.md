@@ -11,7 +11,6 @@
                 </svg>
             </a>
         </div>
-        --
         <table role="table">
             <thead>
                 <tr>
