@@ -128,7 +128,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-03: Consultar OC</h3>
+            <h3 class="heading-element"></h3>
             <a id="user-content-uc-03-consultar-oc" class="anchor" aria-label="Permalink: UC-03: Consultar OC" href="#uc-03-consultar-oc">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -137,49 +137,6 @@
                 </svg>
             </a>
         </div>
-        <table role="table">
-            <thead>
-                <tr>
-                    <th><strong>Aspecto</strong></th>
-                    <th><strong>Descrição</strong></th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td><strong>Função</strong></td>
-                    <td>Permite que o usuário consulte as ordens de compra registradas no sistema.</td>
-                </tr>
-                <tr>
-                    <td><strong>Atores</strong></td>
-                    <td>Usuário</td>
-                </tr>
-                <tr>
-                    <td><strong>Pré-condições</strong></td>
-                    <td>O usuário deve estar autenticado no sistema e ter realizado ordens de compra previamente.</td>
-                </tr>
-                <tr>
-                    <td><strong>Pós-Condição</strong></td>
-                    <td>O usuário visualiza a lista de ordens de compra (OC) registradas.</td>
-                </tr>
-                <tr>
-                    <td><strong>Fluxo Principal</strong></td>
-                    <td>
-                        1. O usuário acessa a página de consulta de OC.<br />
-                        2. O sistema exibe as OC registradas.<br />
-                        3. O usuário pode selecionar uma OC específica para ver detalhes adicionais.
-                    </td>
-                </tr>
-                <tr>
-                    <td><strong>Fluxo Alternativo</strong></td>
-                    <td>Não há</td>
-                </tr>
-                <tr>
-                    <td><strong>Fluxo de Exceção</strong></td>
-                    <td>1. Se não houver OC registrada no sistema, o sistema exibe uma mensagem informando que não há registros disponíveis.</td>
-                </tr>
-            </tbody>
-        </table>
-        <hr />
         <div class="markdown-heading">
             <h3 class="heading-element">UC-03: Permitir o envio de ordem de compra (OC)</h3>
             <a id="user-content-uc-04-permitir-o-envio-de-oc" class="anchor" aria-label="Permalink: UC-04: Permitir o envio de OC" href="#uc-04-permitir-o-envio-de-oc">
