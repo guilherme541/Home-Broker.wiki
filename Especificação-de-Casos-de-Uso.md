@@ -21,7 +21,7 @@
             <tbody>
                 <tr>
                     <td><strong>Função</strong></td>
-                    <td>Permite que um usuário autenticado acesse o sistema fornecendo suas credenciais (e-mail e senha).</td>
+                    <td>Permite que um usuário autenticado acesse o sistema fornecendo suas credenciais (e-mail e senha ou nome de usuário e senha).</td>
                 </tr>
                 <tr>
                     <td><strong>Atores</strong></td>
