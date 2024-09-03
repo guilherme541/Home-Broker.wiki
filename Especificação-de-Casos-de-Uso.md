@@ -525,7 +525,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-11: Consultar valores de abertura, fechamento, máxima e mínima diária</h3>
+            <h3 class="heading-element">UC-17: Consultar valores de abertura, fechamento, máxima e mínima diária</h3>
             <a
                 id="user-content-uc-11-consultar-métricas-de-abertura-fechamento-máxima-e-mínima-diária"
                 class="anchor"
