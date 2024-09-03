@@ -465,7 +465,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-10: Gerenciar acessos e usuários da plataforma</h3>
+            <h3 class="heading-element">UC-16: Simular opção de negocios</h3>
             <a id="user-content-uc-10-gerenciar-acessos-e-usuários-da-plataforma" class="anchor" aria-label="Permalink: UC-10: Gerenciar acessos e usuários da plataforma" href="#uc-10-gerenciar-acessos-e-usuários-da-plataforma">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
@@ -798,7 +798,7 @@
         </table>
         <hr />
         <div class="markdown-heading">
-            <h3 class="heading-element">UC-16: Cancelamento da OV</h3>
+            <h3 class="heading-element">UC-10: Cancelamento da OV</h3>
             <a id="user-content-uc-16-cancelar-ov" class="anchor" aria-label="Permalink: UC-16: Cancelar OV" href="#uc-16-cancelar-ov">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
                     <path
