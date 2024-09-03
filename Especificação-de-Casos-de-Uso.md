@@ -484,42 +484,38 @@
             <tbody>
                 <tr>
                     <td><strong>Função</strong></td>
-                    <td>Permite que a equipe de suporte gerencie os acessos e usuários da plataforma.</td>
+                    <td>Permite que o usuário simule ordens de compra e vendas .</td>
                 </tr>
                 <tr>
                     <td><strong>Atores</strong></td>
-                    <td>Usuário e Suporte</td>
+                    <td>Usuário</td>
                 </tr>
                 <tr>
                     <td><strong>Pré-condições</strong></td>
-                    <td>O usuário deve estar autenticado como administrador do sistema.</td>
+                    <td>O usuário deve estar autenticado no sistema.</td>
                 </tr>
                 <tr>
                     <td><strong>Pós-condições</strong></td>
-                    <td>As mudanças nos acessos e usuários são aplicadas conforme as ações do administrador.</td>
+                    <td>O usuário irá visualizar um relatório com resultado da ordem de compra/venda simulada .</td>
                 </tr>
                 <tr>
                     <td><strong>Fluxo Principal</strong></td>
                     <td>
-                        1. O administrador acessa a página de gerenciamento de usuários.<br />
-                        2. O sistema exibe a lista de usuários cadastrados e suas permissões.<br />
-                        3. O administrador seleciona a ação desejada (criar, modificar, remover).<br />
-                        4. O sistema exibe um formulário ou confirmação, dependendo da ação escolhida.<br />
-                        5. O administrador preenche os campos necessários ou confirma a ação.<br />
-                        6. O sistema aplica as mudanças e exibe uma mensagem de confirmação.
+                        1. O usuário acessa a página de envio de simulação.<br />
+                        2. O sistema exibe um formulário para realizar a simulação de ordem de compra/venda.<br />
+                        3. O usuário preenche os campos obrigatórios.<br />
+                        4. O sistema gera uma simulação e exibe uma confirmação de sucesso.
                     </td>
                 </tr>
                 <tr>
                     <td><strong>Fluxo Alternativo</strong></td>
                     <td>
-                        1. O administrador pode optar por não realizar a ação.<br />
-                        2. O sistema não aplica as mudanças.<br />
-                        3. O administrador é retornado para a visão de lista de usuários.
+                        Não há.<br />
                     </td>
                 </tr>
                 <tr>
                     <td><strong>Fluxo de Exceção</strong></td>
-                    <td>1. Se ocorrer um erro durante a ação (por exemplo, o usuário já existe ou não pode ser removido), o sistema exibe uma mensagem de erro e permite que o administrador altere as informações ou cancele a ação.</td>
+                    <td>Não há</td>
                 </tr>
             </tbody>
         </table>
