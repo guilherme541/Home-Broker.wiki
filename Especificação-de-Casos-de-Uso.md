@@ -42,9 +42,10 @@
                     <td><strong>Fluxo Principal</strong></td>
                     <td>
                         1. O usuário acessa a página de login do sistema.<br />
-                        2. O sistema apresenta os campos para inserção de e-mail e senha.<br />
-                        3. O sistema valida as credenciais fornecidas.<br />
-                        4. Se as credenciais estiverem corretas, o sistema autentica o usuário e redireciona para a página inicial ou dashboard.
+                        2. O sistema apresenta o formulário com os campos para inserção de e-mail e senha.<br />
+                        3. O usuário preenche o formulário e envia ao sistema.<br />
+                        4. O sistema valida as credenciais fornecidas.<br />
+                        5. Se as credenciais estiverem corretas, o sistema autentica o usuário e redireciona para a página inicial ou dashboard.
                     </td>
                 </tr>
                 <tr>
