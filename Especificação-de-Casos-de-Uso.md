@@ -106,9 +106,10 @@
                     <td>
                         1. O usuário acessa a página de cadastro do sistema.<br />
                         2. O sistema apresenta os campos para o usuário inserir suas informações (nome, e-mail, senha, documento).<br />
-                        3. O sistema valida as informações inseridas.<br />
-                        4. Se as informações estiverem corretas, o sistema cria uma nova conta de usuário e exibe uma mensagem de sucesso.<br />
-                        5. O usuário é redirecionado para a página de login.
+                        4. O usuário preenche os campos e envia para o formulário para o sistema.<br />
+                        5. O sistema valida as informações inseridas.<br />
+                        6. Se as informações estiverem corretas, o sistema cria uma nova conta de usuário e exibe uma mensagem de sucesso.<br />
+                        7. O usuário é redirecionado para a página de login.
                     </td>
                 </tr>
                 <tr>
