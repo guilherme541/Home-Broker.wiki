@@ -1,1 +1,10 @@
-![CadastroUsuario drawio](https://github.com/user-attachments/assets/b8d45cae-7cf5-456b-913d-8030a131c5a9)
+UC-02 Cadastrar Usuário 
+![image](https://github.com/user-attachments/assets/6b29b9b5-9b70-4345-bf29-79f945eeba6c)
+
+UC-01 Login
+![image](https://github.com/user-attachments/assets/1cd7e483-32ee-469e-88bb-8ee052f813e7)
+
+Recuperar senha:
+![image](https://github.com/user-attachments/assets/4a709099-3583-4509-bb99-53a1a24845a8)
+
+
