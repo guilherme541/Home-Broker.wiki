@@ -179,10 +179,10 @@
                         1. O usuário acessa a página de envio de OC.<br />
                         2. O sistema exibe um formulário para o envio de OC.<br />
                         3. O usuário preenche os campos obrigatórios.<br />
-                        4. O sistema realiza uma consulta ao valor do ativo.
-                        5. O sistema verifica se há saldo suficiente na carteira.
-                        6. É enviada a ordem de compra
-                        7. O ativo é adicionado na carteira do usuário
+                        4. O sistema realiza uma consulta ao valor do ativo.<br />
+                        5. O sistema verifica se há saldo suficiente na carteira.<br />
+                        6. É enviada a ordem de compra<br />
+                        7. O ativo é adicionado na carteira do usuário<br />
                     </td>
                 </tr>
                 <tr>
