@@ -28,3 +28,6 @@
 # UC-06 Permitir consulta de status da OC
 ![image](https://github.com/user-attachments/assets/c71e9a88-fca6-4cc4-b562-07327863f96e)
 
+# UC-16 Simular opção de negócios
+![image](https://github.com/user-attachments/assets/1f58c002-40d9-4cd4-8642-90f19c3e3218)
+
