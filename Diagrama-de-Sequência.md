@@ -24,3 +24,7 @@
 
 # UC-08: Permitir o envio de OC por gatilho:
 ![WhatsApp Image 2024-10-01 at 17 19 07](https://github.com/user-attachments/assets/21d0a914-5a40-4394-96b2-bcbdb5cadcda)
+
+# UC-06 Permitir consulta de status da OC
+![image](https://github.com/user-attachments/assets/c71e9a88-fca6-4cc4-b562-07327863f96e)
+
