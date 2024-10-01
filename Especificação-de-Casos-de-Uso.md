@@ -197,6 +197,63 @@
         </table>
         <hr />
         <div class="markdown-heading">
+            <h3 class="heading-element">UC-04: Cancelamento da ordem de compra</h3>
+            <a id="user-content-uc-07-cancelar-a-oc" class="anchor" aria-label="Permalink: UC-07: Cancelar a OC" href="#uc-07-cancelar-a-oc">
+                <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
+                    <path
+                        d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"
+                    ></path>
+                </svg>
+            </a>
+        </div>
+        <table role="table">
+            <thead>
+                <tr>
+                    <th><strong>Aspecto</strong></th>
+                    <th><strong>Descrição</strong></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Função</strong></td>
+                    <td>Permite que o usuário cancele uma ordem de compra.</td>
+                </tr>
+                <tr>
+                    <td><strong>Atores</strong></td>
+                    <td>Usuário</td>
+                </tr>
+                <tr>
+                    <td><strong>Pré-condições</strong></td>
+                    <td>O usuário deve estar autenticado e autorizado a cancelar OC. A OC deve estar em um estado que permita o cancelamento.</td>
+                </tr>
+                <tr>
+                    <td><strong>Pós-Condição</strong></td>
+                    <td>A OC é cancelada e removida da lista de OC ativas.</td>
+                </tr>
+                <tr>
+                    <td><strong>Fluxo Principal</strong></td>
+                    <td>
+                        1. O usuário acessa a página de consulta de OC.<br />
+                        2. O sistema exibe as OCs.<br />
+                        3. O usuário seleciona a OC que deseja cancelar.<br />
+                        4. O sistema cancela a OC e exibe uma mensagem de confirmação.
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>Fluxo Alternativo</strong></td>
+                    <td>
+                        1. O usuário pode optar por não cancelar a OC após visualizar a confirmação.<br />
+                        1.1. O sistema mantém a OC original e retorna para a lista de OC.
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>Fluxo de Exceção</strong></td>
+                    <td>1. Se a OC não puder ser cancelada (por exemplo, já foi executada), o sistema exibe uma mensagem informando que o cancelamento não é permitido.</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr />
+        <div class="markdown-heading">
             <h3 class="heading-element">UC-05: Modificação da ordem de compra</h3>
             <a id="user-content-uc-05-modificar-oc" class="anchor" aria-label="Permalink: UC-05: Modificar OC" href="#uc-05-modificar-oc">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
@@ -303,63 +360,6 @@
                 <tr>
                     <td><strong>Fluxo de Exceção</strong></td>
                     <td>1. Se houver erros nas condições de gatilho, o sistema exibe uma mensagem de erro e permite que o usuário corrija os dados.</td>
-                </tr>
-            </tbody>
-        </table>
-        <hr />
-        <div class="markdown-heading">
-            <h3 class="heading-element">UC-04: Cancelamento da ordem de compra</h3>
-            <a id="user-content-uc-07-cancelar-a-oc" class="anchor" aria-label="Permalink: UC-07: Cancelar a OC" href="#uc-07-cancelar-a-oc">
-                <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
-                    <path
-                        d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"
-                    ></path>
-                </svg>
-            </a>
-        </div>
-        <table role="table">
-            <thead>
-                <tr>
-                    <th><strong>Aspecto</strong></th>
-                    <th><strong>Descrição</strong></th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td><strong>Função</strong></td>
-                    <td>Permite que o usuário cancele uma ordem de compra.</td>
-                </tr>
-                <tr>
-                    <td><strong>Atores</strong></td>
-                    <td>Usuário</td>
-                </tr>
-                <tr>
-                    <td><strong>Pré-condições</strong></td>
-                    <td>O usuário deve estar autenticado e autorizado a cancelar OC. A OC deve estar em um estado que permita o cancelamento.</td>
-                </tr>
-                <tr>
-                    <td><strong>Pós-Condição</strong></td>
-                    <td>A OC é cancelada e removida da lista de OC ativas.</td>
-                </tr>
-                <tr>
-                    <td><strong>Fluxo Principal</strong></td>
-                    <td>
-                        1. O usuário acessa a página de consulta de OC.<br />
-                        2. O sistema exibe as OCs.<br />
-                        3. O usuário seleciona a OC que deseja cancelar.<br />
-                        4. O sistema cancela a OC e exibe uma mensagem de confirmação.
-                    </td>
-                </tr>
-                <tr>
-                    <td><strong>Fluxo Alternativo</strong></td>
-                    <td>
-                        1. O usuário pode optar por não cancelar a OC após visualizar a confirmação.<br />
-                        1.1. O sistema mantém a OC original e retorna para a lista de OC.
-                    </td>
-                </tr>
-                <tr>
-                    <td><strong>Fluxo de Exceção</strong></td>
-                    <td>1. Se a OC não puder ser cancelada (por exemplo, já foi executada), o sistema exibe uma mensagem informando que o cancelamento não é permitido.</td>
                 </tr>
             </tbody>
         </table>
