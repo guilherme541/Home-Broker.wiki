@@ -16,5 +16,5 @@
 # UC-03: Permitir o envio de ordem de compra (OC):
 ![ordemDeCompra drawio](https://github.com/user-attachments/assets/63bce7c7-7d64-49c4-818a-c6ee64da84e5)
 
-# UC-03: Permitir o envio de ordem de compra (OC):
+# UC-05: Modificação da ordem de compra:
 ![WhatsApp Image 2024-10-01 at 16 02 49](https://github.com/user-attachments/assets/21b167f7-84a9-491f-8e89-f39aaf1165c1)
