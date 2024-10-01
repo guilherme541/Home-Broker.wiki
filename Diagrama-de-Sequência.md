@@ -4,10 +4,10 @@
 # UC-01 Login
 ![image](https://github.com/user-attachments/assets/1cd7e483-32ee-469e-88bb-8ee052f813e7)
 
-# Recuperar senha:
+# UC-01 Recuperar senha:
 ![image](https://github.com/user-attachments/assets/4a709099-3583-4509-bb99-53a1a24845a8)
 
-# Consultar Açoes:
+# Consultar Ações:
 ![image](https://github.com/user-attachments/assets/12d1bb86-159a-4699-9902-7536125f5368)
 
 # Agrupar Açoes:
