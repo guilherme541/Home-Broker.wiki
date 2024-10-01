@@ -10,6 +10,9 @@
 # Consultar Açoes:
 ![image](https://github.com/user-attachments/assets/12d1bb86-159a-4699-9902-7536125f5368)
 
+# Agrupar Açoes:
+![image](https://github.com/user-attachments/assets/12d1bb86-159a-4699-9902-7536125f5368)
+
 # Permitir ordem de compra:
 ![ordemDeCompra drawio](https://github.com/user-attachments/assets/63bce7c7-7d64-49c4-818a-c6ee64da84e5)
 
