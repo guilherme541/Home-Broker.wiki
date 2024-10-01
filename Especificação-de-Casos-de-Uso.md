@@ -363,6 +363,58 @@
         </table>
         <hr />
         <div class="markdown-heading">
+            <h3 class="heading-element">UC-07: Consultar histórico de OC</h3>
+            <a id="user-content-uc-09-consultar-histórico-de-oc" class="anchor" aria-label="Permalink: UC-09: Consultar histórico de OC" href="#uc-09-consultar-histórico-de-oc">
+                <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
+                    <path
+                        d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"
+                    ></path>
+                </svg>
+            </a>
+        </div>
+        <table role="table">
+            <thead>
+                <tr>
+                    <th><strong>Aspecto</strong></th>
+                    <th><strong>Descrição</strong></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Função</strong></td>
+                    <td>Permite que o usuário consulte o histórico de OC registradas no sistema.</td>
+                </tr>
+                <tr>
+                    <td><strong>Atores</strong></td>
+                    <td>Usuário</td>
+                </tr>
+                <tr>
+                    <td><strong>Pré-condições</strong></td>
+                    <td>O usuário deve estar autenticado no sistema e ter realizado OCs previamente.</td>
+                </tr>
+                <tr>
+                    <td><strong>Pós-Condição</strong></td>
+                    <td>O usuário visualiza o histórico de OC registradas.</td>
+                </tr>
+                <tr>
+                    <td><strong>Fluxo Principal</strong></td>
+                    <td>
+                        1. O sistema exibe o histórico das OC registradas.<br />
+                        2. O sistema exibe os detalhes da OC selecionada.
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>Fluxo Alternativo</strong></td>
+                    <td>Não há.</td>
+                </tr>
+                <tr>
+                    <td><strong>Fluxo de Exceção</strong></td>
+                    <td>1. Se não houver OC no histórico, o sistema exibe uma mensagem informando que não há registros.</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr />
+        <div class="markdown-heading">
             <h3 class="heading-element">UC-08: Permitir o envio de OC por gatilho</h3>
             <a id="user-content-uc-06-permitir-o-envio-de-oc-por-gatilho" class="anchor" aria-label="Permalink: UC-06: Permitir o envio de OC por gatilho" href="#uc-06-permitir-o-envio-de-oc-por-gatilho">
                 <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
@@ -413,58 +465,6 @@
                 <tr>
                     <td><strong>Fluxo de Exceção</strong></td>
                     <td>1. Se houver erros nas condições de gatilho, o sistema exibe uma mensagem de erro e permite que o usuário corrija os dados.</td>
-                </tr>
-            </tbody>
-        </table>
-        <hr />
-        <div class="markdown-heading">
-            <h3 class="heading-element">UC-07: Consultar histórico de OC</h3>
-            <a id="user-content-uc-09-consultar-histórico-de-oc" class="anchor" aria-label="Permalink: UC-09: Consultar histórico de OC" href="#uc-09-consultar-histórico-de-oc">
-                <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true">
-                    <path
-                        d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"
-                    ></path>
-                </svg>
-            </a>
-        </div>
-        <table role="table">
-            <thead>
-                <tr>
-                    <th><strong>Aspecto</strong></th>
-                    <th><strong>Descrição</strong></th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td><strong>Função</strong></td>
-                    <td>Permite que o usuário consulte o histórico de OC registradas no sistema.</td>
-                </tr>
-                <tr>
-                    <td><strong>Atores</strong></td>
-                    <td>Usuário</td>
-                </tr>
-                <tr>
-                    <td><strong>Pré-condições</strong></td>
-                    <td>O usuário deve estar autenticado no sistema e ter realizado OCs previamente.</td>
-                </tr>
-                <tr>
-                    <td><strong>Pós-Condição</strong></td>
-                    <td>O usuário visualiza o histórico de OC registradas.</td>
-                </tr>
-                <tr>
-                    <td><strong>Fluxo Principal</strong></td>
-                    <td>
-                        1. O sistema exibe o histórico das OC registradas.<br />
-                        2. O sistema exibe os detalhes da OC selecionada.
-                    </td>
-                </tr>
-                <tr>
-                    <td><strong>Fluxo Alternativo</strong></td>
-                    <td>Não há.</td>
-                </tr>
-                <tr>
-                    <td><strong>Fluxo de Exceção</strong></td>
-                    <td>1. Se não houver OC no histórico, o sistema exibe uma mensagem informando que não há registros.</td>
                 </tr>
             </tbody>
         </table>
