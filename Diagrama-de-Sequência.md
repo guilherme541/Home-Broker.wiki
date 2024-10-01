@@ -46,3 +46,7 @@
 # UC-09: Permitir modificação de ordem de vendas (OV)
 ![image](https://github.com/user-attachments/assets/413ea08d-60f1-47a2-9c24-3c2504b7aa67)
 
+# UC-15: Cotação das ações em carteira
+![image](https://github.com/user-attachments/assets/a0d0274d-7000-414f-9111-2c9cf356cf98)
+
+
