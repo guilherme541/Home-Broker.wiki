@@ -21,3 +21,6 @@
 
 # UC-04: Cancelamento da ordem de compra:
 ![WhatsApp Image 2024-10-01 at 16 03 00](https://github.com/user-attachments/assets/9fc63bf7-c6a2-440c-850b-76475a36c2e8)
+
+# UC-08: Permitir o envio de OC por gatilho:
+![WhatsApp Image 2024-10-01 at 17 19 07](https://github.com/user-attachments/assets/21d0a914-5a40-4394-96b2-bcbdb5cadcda)
