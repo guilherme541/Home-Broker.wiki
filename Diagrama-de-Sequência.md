@@ -18,3 +18,6 @@
 
 # UC-05: Modificação da ordem de compra:
 ![WhatsApp Image 2024-10-01 at 16 02 49](https://github.com/user-attachments/assets/21b167f7-84a9-491f-8e89-f39aaf1165c1)
+
+# UC-04: Cancelamento da ordem de compra:
+![WhatsApp Image 2024-10-01 at 16 03 00](https://github.com/user-attachments/assets/9fc63bf7-c6a2-440c-850b-76475a36c2e8)
