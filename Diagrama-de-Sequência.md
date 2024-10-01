@@ -42,3 +42,7 @@
 
 # UC-11: Permitir o envio de OV por gatilho
 ![image](https://github.com/user-attachments/assets/819a57f3-dc8c-46a9-94d9-7c4d7621aafb)
+
+# UC-09: Permitir modificação de ordem de vendas (OV)
+![image](https://github.com/user-attachments/assets/413ea08d-60f1-47a2-9c24-3c2504b7aa67)
+
