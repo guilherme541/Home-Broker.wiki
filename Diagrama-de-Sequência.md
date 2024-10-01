@@ -34,6 +34,10 @@
 # UC-11: Permitir o envio de OV por gatilho
 ![image](https://github.com/user-attachments/assets/819a57f3-dc8c-46a9-94d9-7c4d7621aafb)
 
+# UC-13: Consultar histórico de OV
+![image](https://github.com/user-attachments/assets/823f1f9c-7159-4f13-9013-0196065ce27d)
+
+
 # UC-15: Cotação das ações em carteira
 ![image](https://github.com/user-attachments/assets/a0d0274d-7000-414f-9111-2c9cf356cf98)
 
@@ -50,4 +54,4 @@
 ![image](https://github.com/user-attachments/assets/12d1bb86-159a-4699-9902-7536125f5368)
 
 # Agrupar Açoes:
-![image](https://github.com/user-attachments/assets/12d1bb86-159a-4699-9902-7536125f5368)
+!![image](https://github.com/user-attachments/assets/57e68d7d-5431-43db-b4c0-ae20a9811f53)
