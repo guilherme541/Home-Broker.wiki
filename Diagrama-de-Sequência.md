@@ -31,3 +31,7 @@
 # UC-16 Simular opção de negócios
 ![image](https://github.com/user-attachments/assets/1f58c002-40d9-4cd4-8642-90f19c3e3218)
 
+#UC-07: Consultar histórico de OC
+![image](https://github.com/user-attachments/assets/1d3b1f41-d31b-43a1-beeb-2871eaafc419)
+
+
