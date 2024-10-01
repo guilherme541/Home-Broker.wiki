@@ -10,12 +10,6 @@
 # UC-03: Permitir o envio de ordem de compra (OC):
 ![ordemDeCompra drawio](https://github.com/user-attachments/assets/63bce7c7-7d64-49c4-818a-c6ee64da84e5)
 
-# Consultar Ações:
-![image](https://github.com/user-attachments/assets/12d1bb86-159a-4699-9902-7536125f5368)
-
-# Agrupar Açoes:
-![image](https://github.com/user-attachments/assets/12d1bb86-159a-4699-9902-7536125f5368)
-
 # UC-04: Cancelamento da ordem de compra:
 ![WhatsApp Image 2024-10-01 at 16 03 00](https://github.com/user-attachments/assets/9fc63bf7-c6a2-440c-850b-76475a36c2e8)
 
@@ -51,3 +45,9 @@
 
 # UC-18: Permitir o envio de ordem de vendas (OV)
 ![image](https://github.com/user-attachments/assets/54b69ec3-83a7-4e17-bad1-e83c46e8b5fe)
+
+# Consultar Ações:
+![image](https://github.com/user-attachments/assets/12d1bb86-159a-4699-9902-7536125f5368)
+
+# Agrupar Açoes:
+![image](https://github.com/user-attachments/assets/12d1bb86-159a-4699-9902-7536125f5368)
