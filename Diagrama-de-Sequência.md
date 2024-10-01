@@ -7,4 +7,6 @@ UC-01 Login
 Recuperar senha:
 ![image](https://github.com/user-attachments/assets/4a709099-3583-4509-bb99-53a1a24845a8)
 
+Consultar Açoes:
+![image](https://github.com/user-attachments/assets/12d1bb86-159a-4699-9902-7536125f5368)
 
