@@ -49,4 +49,6 @@
 # UC-15: Cotação das ações em carteira
 ![image](https://github.com/user-attachments/assets/a0d0274d-7000-414f-9111-2c9cf356cf98)
 
+# UC-10: Cancelamento da OV
+![image](https://github.com/user-attachments/assets/ea9c738d-a0be-44df-afb4-54ba784d0224)
 
