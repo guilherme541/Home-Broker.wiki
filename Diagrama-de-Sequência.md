@@ -37,3 +37,6 @@
 # UC-17: Consultar valores de abertura, fechamento, máxima e mínima diária
 ![image](https://github.com/user-attachments/assets/b8f607ff-ac9e-4690-ba84-d46e3f378cd1)
 
+# UC-18: Permitir o envio de ordem de vendas (OV)
+![image](https://github.com/user-attachments/assets/54b69ec3-83a7-4e17-bad1-e83c46e8b5fe)
+
