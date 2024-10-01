@@ -40,3 +40,5 @@
 # UC-18: Permitir o envio de ordem de vendas (OV)
 ![image](https://github.com/user-attachments/assets/54b69ec3-83a7-4e17-bad1-e83c46e8b5fe)
 
+# UC-11: Permitir o envio de OV por gatilho
+![image](https://github.com/user-attachments/assets/819a57f3-dc8c-46a9-94d9-7c4d7621aafb)
