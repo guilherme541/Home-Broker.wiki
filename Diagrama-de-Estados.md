@@ -1,3 +1,8 @@
+#Usuário
+![image](https://github.com/user-attachments/assets/1a7638a7-1891-4048-936c-faf56cd68cc9)
+
+
+
 # Classe Ordem: simularOrdem()
 ![image](https://github.com/user-attachments/assets/f47c8802-1e07-46e9-b33f-ea2b6c79cef8)
 
