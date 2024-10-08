@@ -7,5 +7,8 @@
 # Classe Ordem: consultarOrdem()
 ![image](https://github.com/user-attachments/assets/ead0db8d-92b4-4a8b-acb6-6f6e5cd29736)
 
+# Classe Ordem: cancelarOrdem()
+![image](https://github.com/user-attachments/assets/292e321b-06f1-4a6b-8ee6-d8e97ecb600b)
+
 # Classe Ativo: consultarAtivo()
 ![image](https://github.com/user-attachments/assets/0256cdae-f9a5-4674-bab5-33a5a8c63659)
