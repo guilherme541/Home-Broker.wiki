@@ -5,4 +5,4 @@
 ![image](https://github.com/user-attachments/assets/c2524cbd-5dbd-4229-bcd2-daa88e9cda92)
 
 # Classe Ativo: consultarAtivo()
-![image](https://github.com/user-attachments/assets/14191810-1249-4893-aa00-43fb27425179)
+![image](https://github.com/user-attachments/assets/0256cdae-f9a5-4674-bab5-33a5a8c63659)
