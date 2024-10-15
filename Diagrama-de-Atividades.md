@@ -16,6 +16,10 @@
 ### UC-15: Cotação das ações em carteira
 ![image](https://github.com/user-attachments/assets/73079699-0e45-48d3-a458-5855d28dac35)
 
+### UC-16: Simular opção de negocios
+![image](https://github.com/user-attachments/assets/13865675-b375-4558-ac6f-1aa010f7c47a)
+
+
 ### UC-17: Consultar valores de abertura, fechamento, máxima e mínima diária
 ![image](https://github.com/user-attachments/assets/075e2acc-abe6-4f29-8a1e-563a523c5e50)
 
