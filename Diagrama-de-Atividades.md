@@ -13,6 +13,9 @@
 ### UC-08: Permitir o envio de OC por gatilho
 ![image](https://github.com/user-attachments/assets/00dcca29-e7a6-42ec-ba13-5e6b05024322)
 
+### UC-10: Cancelamento de OV
+![UC10 drawio](https://github.com/user-attachments/assets/31647aaa-4207-4ba9-8ca1-faa69c96e677)
+
 ### UC-15: Cotação das ações em carteira
 ![image](https://github.com/user-attachments/assets/73079699-0e45-48d3-a458-5855d28dac35)
 
