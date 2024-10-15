@@ -1,6 +1,8 @@
 ### UC-01: Login no sistema
 ![image](https://github.com/user-attachments/assets/c586e6a5-c46d-4b97-a128-8f4ce67f3220)
 
+### UC-02: Cadastrar Cliente
+![image](https://github.com/user-attachments/assets/c5e08378-f90c-4d14-b9bf-532a51779654)
 
 ### UC-06: Permitir consulta de status da OC
 ![image](https://github.com/user-attachments/assets/0c0c7f8d-9ce2-4b3a-b7d5-709309ebee65)
