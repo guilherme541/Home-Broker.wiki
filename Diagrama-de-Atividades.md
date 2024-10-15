@@ -4,6 +4,9 @@
 ### UC-02: Cadastrar Cliente
 ![image](https://github.com/user-attachments/assets/c5e08378-f90c-4d14-b9bf-532a51779654)
 
+### UC-03: Permitir o envio de ordem de compra (OC)
+![image](https://github.com/user-attachments/assets/6dacf029-8ca5-4dd6-a1fd-85fc3d3cde82)
+
 ### UC-04: Cancelamento de OC
 ![UC4](https://github.com/user-attachments/assets/4d5d7001-89d6-4f2f-b136-f19b96cecd55)
 
