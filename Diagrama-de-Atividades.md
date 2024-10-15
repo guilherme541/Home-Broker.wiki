@@ -1,5 +1,5 @@
 ### UC-01: Login no sistema
-![image](https://github.com/user-attachments/assets/6778c088-bbc4-4e7f-a457-aa33cf127643)
+![image](https://github.com/user-attachments/assets/c586e6a5-c46d-4b97-a128-8f4ce67f3220)
 
 
 ### UC-06: Permitir consulta de status da OC
