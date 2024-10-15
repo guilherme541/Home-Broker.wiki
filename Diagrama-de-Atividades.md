@@ -8,4 +8,8 @@
 ### UC-07: Consultar histórico de OC
 ![image](https://github.com/user-attachments/assets/d1356658-0619-4900-b5ee-49837942cb70)
 
+### UC-17: Consultar valores de abertura, fechamento, máxima e mínima diária
+![image](https://github.com/user-attachments/assets/075e2acc-abe6-4f29-8a1e-563a523c5e50)
+
+
 
