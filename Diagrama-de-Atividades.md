@@ -4,6 +4,9 @@
 ### UC-02: Cadastrar Cliente
 ![image](https://github.com/user-attachments/assets/c5e08378-f90c-4d14-b9bf-532a51779654)
 
+### UC-04: Cancelamento de OC
+![UC4](https://github.com/user-attachments/assets/4d5d7001-89d6-4f2f-b136-f19b96cecd55)
+
 ### UC-06: Permitir consulta de status da OC
 ![image](https://github.com/user-attachments/assets/0c0c7f8d-9ce2-4b3a-b7d5-709309ebee65)
 
