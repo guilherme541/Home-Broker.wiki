@@ -10,6 +10,9 @@
 ### UC-04: Cancelamento de OC
 ![UC4](https://github.com/user-attachments/assets/4d5d7001-89d6-4f2f-b136-f19b96cecd55)
 
+### UC-05: Modificação da ordem de compra
+![image](https://github.com/user-attachments/assets/9e59a932-02e4-4936-92a5-417d13f51c56)
+
 ### UC-06: Permitir consulta de status da OC
 ![image](https://github.com/user-attachments/assets/0c0c7f8d-9ce2-4b3a-b7d5-709309ebee65)
 
@@ -18,6 +21,9 @@
 
 ### UC-08: Permitir o envio de OC por gatilho
 ![image](https://github.com/user-attachments/assets/00dcca29-e7a6-42ec-ba13-5e6b05024322)
+
+### UC-09: Permitir modificação de ordem de vendas (OV)
+![image](https://github.com/user-attachments/assets/2d757490-91cc-4ad7-b134-b579e9c91107)
 
 ### UC-10: Cancelamento de OV
 ![UC10 drawio](https://github.com/user-attachments/assets/31647aaa-4207-4ba9-8ca1-faa69c96e677)
