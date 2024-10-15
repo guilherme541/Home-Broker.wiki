@@ -7,8 +7,7 @@
 ### UC-06: Permitir consulta de status da OC
 ![image](https://github.com/user-attachments/assets/0c0c7f8d-9ce2-4b3a-b7d5-709309ebee65)
 
-### UC-07: Consultar histórico de OC
-### UC-13: Consultar histórico de OV
+### UC-07: Consultar histórico de OC e UC-13: Consultar histórico de OV
 ![image](https://github.com/user-attachments/assets/d1356658-0619-4900-b5ee-49837942cb70)
 
 ### UC-08: Permitir o envio de OC por gatilho
