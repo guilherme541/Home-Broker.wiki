@@ -14,7 +14,7 @@
 ![image](https://github.com/user-attachments/assets/00dcca29-e7a6-42ec-ba13-5e6b05024322)
 
 ### UC-15: Cotação das ações em carteira
-
+![image](https://github.com/user-attachments/assets/73079699-0e45-48d3-a458-5855d28dac35)
 
 ### UC-17: Consultar valores de abertura, fechamento, máxima e mínima diária
 ![image](https://github.com/user-attachments/assets/075e2acc-abe6-4f29-8a1e-563a523c5e50)
